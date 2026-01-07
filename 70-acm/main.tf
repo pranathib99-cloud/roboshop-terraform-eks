@@ -2,6 +2,7 @@
 resource "aws_acm_certificate" "roboshop" {
   domain_name       = "*.${var.domain_name}"
   validation_method = "DNS"
+  # Subject Alternative Names
 
   tags = merge(
     local.common_tags,
